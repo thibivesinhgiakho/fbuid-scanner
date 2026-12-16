@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tool Quét UID Facebook Miễn Phí - Extension Quét UID Chrome FBUID v1.8.1</title>
+  <meta name="description" content="FBUID Scanner v1.8.1 là tool quét UID Facebook &amp; extension quét UID Chrome miễn phí dùng thử: lấy UID comment, lọc người thả cảm xúc Like, Share, quét UID thành viên Group ra Excel CSV an toàn không cần Token." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="canonical" href="https://quocduymaps.io.vn/" />
+
+  <!-- Favicon & App Icons -->
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png" />
+
+  <!-- Open Graph / Facebook / Zalo Preview -->
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="FBUID Scanner - Tool Quét UID Facebook" />
+  <meta property="og:title" content="Tool Quét UID Facebook Miễn Phí - Extension Quét UID Chrome FBUID v1.8.1" />
+  <meta property="og:description" content="Quét UID Comment, Like, Share bài viết (cả link pfbid, Reels) và thành viên Group Facebook chỉ 1 click. Không cần dán Cookie/Token, hạn chế tối đa Checkpoint!" />
+  <meta property="og:url" content="https://quocduymaps.io.vn/" />
+  <meta property="og:image" content="https://quocduymaps.io.vn/assets/images/og-banner.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Tool Quét UID Facebook - Extension Quét UID Chrome FBUID v1.8.1" />
+  <meta name="twitter:description" content="Lấy UID comment, thả cảm xúc Like, Share &amp; thành viên Group Facebook xuất CSV/Excel trong 30 giây." />
+  <meta name="twitter:image" content="https://quocduymaps.io.vn/assets/images/og-banner.png" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- JSON-LD Structured Data: SoftwareApplication + VideoObject + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "FBUID Scanner - Tool Quét UID Facebook",
+        "operatingSystem": "Windows, macOS, Linux (Google Chrome, Cốc Cốc, Microsoft Edge)",
+        "applicationCategory": "BrowserApplication",
+        "softwareVersion": "1.8.1",
+        "description": "Extension quét UID Chrome hỗ trợ lấy UID người comment, like, share bài viết (hỗ trợ link pfbid, Reels), quét thành viên Group và lấy UID Profile xuất ra file CSV/Excel an toàn không cần Token.",
+        "downloadUrl": "https://quocduymaps.io.vn/downloads/FBUID-Scanner-v1.8.1.zip",
+        "image": "https://quocduymaps.io.vn/assets/images/og-banner.png",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "VND",
+          "description": "Miễn phí tải về và dùng thử trực tiếp trên trình duyệt Chrome"
+        }
+      },
+      {
+        "@type": "VideoObject",
+        "name": "Hướng dẫn sử dụng Tool Quét UID Facebook FBUID Scanner trên Chrome",
+        "description": "Video hướng dẫn chi tiết cách cài đặt và sử dụng extension quét UID Chrome FBUID Scanner để lấy UID comment, like, share bài viết và quét thành viên Group Facebook.",
+        "thumbnailUrl": [
+          "https://i.ytimg.com/vi/VsbkdiwOQD0/hqdefault.jpg",
+          "https://quocduymaps.io.vn/assets/images/og-banner.png"
+        ],
+        "uploadDate": "2026-12-01T08:00:00+07:00",
+        "embedUrl": "https://www.youtube.com/embed/VsbkdiwOQD0",
+        "contentUrl": "https://www.youtube.com/watch?v=VsbkdiwOQD0"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Tool quét UID Facebook FBUID Scanner có cần nhập Cookie hay Access Token không?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Không. FBUID Scanner v1.8.1 là tiện ích mở rộng chạy trực tiếp trên trình duyệt Chrome/Cốc Cốc của bạn, không yêu cầu dán Cookie hay đăng nhập tài khoản Facebook vào bên thứ 3, giúp bảo vệ tài khoản và hạn chế tối đa nguy cơ checkpoint."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Extension quét UID Chrome này có quét được bài viết dạng link pfbid mới và Reels không?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Có. Phiên bản FBUID v1.8.1 tích hợp bộ giải mã tự động chuyển đổi mọi link pfbid, bài viết Fanpage, Group, Video và Facebook Reels sang ID bài viết chuẩn để quét đầy đủ danh sách Comment, Like và Share."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Làm sao để xuất danh sách UID đã quét ra file Excel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ngay trên bảng kết quả màu xanh hiển thị trên màn hình Facebook, bạn chỉ cần nhấn nút Export to file để tải về file CSV (định dạng UID và Tên khách hàng) mở trực tiếp bằng Excel hoặc Google Sheets, hoặc nhấn Copy to clipboard để sao chép nhanh."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Chuyển đến nội dung chính</a>
+
+  <!-- Top Announcement -->
+  <div class="topbar">
+    <div class="container">
+      🚀 <strong>Phiên bản mới FBUID Scanner v1.8.1:</strong> Hỗ trợ quét link <code>pfbid</code>, Reels, Group kín &amp; dùng thử miễn phí!
+      <a href="changelog.html">Xem chi tiết bản cập nhật →</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Trang chủ FBUID Scanner">
+        <img src="assets/images/logo-64.png" alt="Logo FBUID Scanner Tool Quét UID Facebook" width="42" height="42" />
+        <div>
+          FBUID Scanner
+          <span class="brand-sub">Extension Quét UID Chrome v1.8.1</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Mở menu điều hướng" aria-expanded="false">☰</button>
+
+      <nav class="main-nav" aria-label="Menu chính">
+        <a href="index.html" class="active">Trang chủ</a>
+        <a href="huong-dan-cai-dat.html">Cài đặt</a>
+        <a href="huong-dan-su-dung.html">Hướng dẫn dùng</a>
+        <a href="blog/index.html">Blog SEO &amp; Thủ thuật</a>
+        <a href="faq.html">FAQ</a>
+        <a href="changelog.html">Changelog</a>
+        <a href="lien-he.html">Liên hệ</a>
+      </nav>
+
+      <div class="header-cta">
+        <a class="btn btn-sm btn-outline" href="https://500kuser.com/paytool/fbuid/" target="_blank" rel="noopener">Nhận Key Active</a>
+        <a class="btn btn-sm btn-primary" href="downloads/FBUID-Scanner-v1.8.1.zip" download>⬇ Tải Tool (.ZIP)</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge-pill">⚡ Chuẩn Chrome Manifest V3 · Tương thích Chrome, Cốc Cốc, Edge</span>
+          <h1>Tool Quét UID Facebook Nhanh &amp; An Toàn Nhất — <span>Extension Quét UID Chrome</span></h1>
+          <p class="hero-lead">
+            <strong>FBUID Scanner v1.8.1</strong> giúp bạn <strong>lấy UID comment</strong>, lọc UID người thả cảm xúc (Like/Tim), người Share bài viết quảng cáo của đối thủ và <strong>quét UID group</strong> xuất ra file Excel/CSV chỉ sau 1 cú nhấp chuột — hoàn toàn không cần dán Cookie hay Access Token rủi ro.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="downloads/FBUID-Scanner-v1.8.1.zip" download>
+              ⬇ Tải Miễn Phí FBUID v1.8.1 (.ZIP)
+            </a>
+            <a class="btn btn-outline" href="huong-dan-cai-dat.html">
+              📖 Hướng Dẫn Cài Đặt 60 Giây
+            </a>
+          </div>
+
+          <ul class="trust-list">
+            <li>Dùng thử miễn phí ngay khi cài</li>
+            <li>Không cần lấy Token/Cookie thủ công</li>
+            <li>Giải mã mọi link <code>pfbid</code> &amp; Reels</li>
+            <li>Tự động lọc trùng &amp; xuất CSV/Excel</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <img
+            src="assets/images/ui-popup-quet-post.svg"
+            alt="Giao diện Tool quét UID Facebook FBUID Scanner v1.8.1 trên trình duyệt Chrome"
+            width="840"
+            height="480"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Video YouTube Embed Section (Boosts Dwell Time & Video SEO) -->
+    <section class="section" id="video-huong-dan">
+      <div class="container">
+        <div class="section-header">
+          <h2>Video Thực Chiến: Cách Dùng Extension Quét UID Chrome FBUID</h2>
+          <p>Xem trực tiếp thao tác cài đặt và quét hàng trăm UID khách hàng tiềm năng từ bài viết &amp; hội nhóm Facebook chỉ trong vài phút.</p>
+        </div>
+
+        <div class="video-showcase">
+          <div
+            class="yt-facade"
+            role="button"
+            tabindex="0"
+            data-yt-id="VsbkdiwOQD0"
+            data-yt-title="Hướng dẫn cài đặt và sử dụng Tool quét UID Facebook FBUID Scanner v1.8.1"
+            aria-label="Phát video hướng dẫn sử dụng Tool quét UID Facebook FBUID Scanner"
+          >
+            <img
+              class="yt-thumb"
+              src="https://i.ytimg.com/vi/VsbkdiwOQD0/hqdefault.jpg"
+              alt="Video hướng dẫn sử dụng tool quét UID Facebook trên YouTube"
+              width="856"
+              height="482"
+              loading="lazy"
+            />
+            <div class="yt-overlay">
+              <div class="yt-play-btn" aria-hidden="true"></div>
+              <span class="yt-caption">▶ Bấm để xem Video hướng dẫn chi tiết FBUID Scanner</span>
+            </div>
+            <noscript>
+              <iframe
+                width="856"
+                height="482"
+                src="https://www.youtube-nocookie.com/embed/VsbkdiwOQD0"
+                title="Video hướng dẫn Tool quét UID Facebook"
+                allowfullscreen
+              ></iframe>
+            </noscript>
+          </div>
+          <div class="video-meta-bar">
+            <span>🎬 Video chính thức: Hướng dẫn cài đặt &amp; quét UID Comment, Like, Group thực tế</span>
+            <a href="https://www.youtube.com/watch?v=VsbkdiwOQD0" target="_blank" rel="noopener">Mở xem trực tiếp trên YouTube ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Core Scanning Modes -->
+    <section class="section section-alt" id="tinh-nang">
+      <div class="container">
+        <div class="section-header">
+          <h2>3 Chế Độ Quét Chuyên Sâu Trong Một Tiện Ích Nhỏ Gọn</h2>
+          <p>Được tối ưu riêng cho nhà quảng cáo Facebook Ads, chủ shop bán hàng online, đội ngũ Telesale, Bất động sản và MMO Việt Nam.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon">💬</div>
+            <h3>1. Quét UID Bài Viết (Comment, Like, Share)</h3>
+            <p>Thu thập trọn bộ danh sách khách hàng thật đang quan tâm và tương tác trực tiếp dưới bài chạy quảng cáo của đối thủ:</p>
+            <ul>
+              <li><strong>Lấy UID comment:</strong> Quét toàn bộ bình luận chính và cả các bình luận trả lời lồng nhau.</li>
+              <li><strong>Lọc người thả cảm xúc:</strong> Trích xuất danh sách người bấm Like, Yêu thích, Quan tâm.</li>
+              <li><strong>Quét lượt Share:</strong> Tìm ra những tài khoản lan truyền bài viết mạnh nhất.</li>
+              <li>Hỗ trợ mọi URL: link <code>pfbid...</code> mới, Video, Reels, bài Fanpage &amp; Group.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">👥</div>
+            <h3>2. Quét UID Thành Viên Group An Toàn</h3>
+            <p>Khai thác đúng tệp khách hàng nằm trong các hội nhóm chuyên ngành (cư dân chung cư, mẹ bỉm sữa, chủ xe, kinh doanh...):</p>
+            <ul>
+              <li>Tự động điều hướng sang tab Thành viên (<code>/members</code>) và cuộn trang mượt mà.</li>
+              <li><strong>Cơ chế DOM Auto-Scroll:</strong> Không đòi xin Token OAuth rủi ro, giảm 99% nguy cơ khóa nick.</li>
+              <li>Quét tốt cả <strong>Group Công Khai</strong> lẫn <strong>Group Kín</strong> (chỉ cần nick bạn đã tham gia nhóm).</li>
+              <li>Tự động loại bỏ nút rác và tài khoản vô hiệu hóa.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🪪</div>
+            <h3>3. Lấy UID Profile &amp; Xuất CSV 1 Click</h3>
+            <p>Chuyển đổi tức thì bất kỳ đường dẫn trang cá nhân hoặc Fanpage nào sang mã số định danh Numeric UID chuẩn xác:</p>
+            <ul>
+              <li>Dán link <code>facebook.com/username</code> nhận ngay dãy số UID trong 1 giây.</li>
+              <li>Bảng điều khiển xanh nổi ngay trên màn hình Facebook, cho phép <strong>Dừng / Tiếp tục</strong> linh hoạt.</li>
+              <li>Định dạng kết quả sạch <code>UID|Tên khách hàng</code>, tự động khử trùng lặp 100%.</li>
+              <li>Xuất thẳng ra file <strong>.CSV (Excel)</strong> hoặc <strong>Copy to clipboard</strong> tức thì.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div style="margin-top: 38px;">
+          <img
+            src="assets/images/ui-panel-ket-qua-uid.svg"
+            alt="Bảng kết quả xuất file CSV Excel của tool quét UID Facebook FBUID Scanner"
+            width="840"
+            height="460"
+            loading="lazy"
+            style="margin: 0 auto; border-radius: 18px; box-shadow: 0 16px 38px rgba(15,23,42,0.12);"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Workflow & Comparison Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Tại Sao Hàng Ngàn Marketer Chọn FBUID Scanner Thay Vì Phần Mềm Cũ?</h2>
+          <p>Meta liên tục siết chặt thuật toán chống tự động hóa và đổi cấu trúc link sang <code>pfbid</code>. Đây là sự khác biệt giúp FBUID v1.8.1 hoạt động bền bỉ:</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="seo-table">
+            <thead>
+              <tr>
+                <th>Tiêu chí so sánh</th>
+                <th class="highlight-col">FBUID Scanner v1.8.1 (Extension Chrome)</th>
+                <th>Phần mềm cài máy (.EXE) truyền thống</th>
+                <th>Web lấy UID online miễn phí</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Yêu cầu Cookie / Access Token</strong></td>
+                <td class="highlight-col">✓ Không cần dán Cookie/Token ra ngoài</td>
+                <td>✕ Bắt buộc nhập Cookie/Token dễ mất nick</td>
+                <td>✓ Không cần nhưng chỉ lấy được 1 link đơn</td>
+              </tr>
+              <tr>
+                <td><strong>Độ an toàn chống Checkpoint</strong></td>
+                <td class="highlight-col">✓ Rất cao (chạy trên phiên trình duyệt thật)</td>
+                <td>✕ Dễ dính checkpoint khi quét hàng loạt</td>
+                <td>✓ An toàn nhưng không quét được danh sách</td>
+              </tr>
+              <tr>
+                <td><strong>Quét link pfbid mới &amp; Reels</strong></td>
+                <td class="highlight-col">✓ Tự động giải mã pfbid &amp; Reels chuẩn xác</td>
+                <td>△ Thường xuyên lỗi khi Facebook đổi API</td>
+                <td>✕ Đa số báo lỗi không tìm thấy bài viết</td>
+              </tr>
+              <tr>
+                <td><strong>Quét thành viên Group kín</strong></td>
+                <td class="highlight-col">✓ Quét mượt mọi Group nick đã tham gia</td>
+                <td>△ Cần cấu hình proxy &amp; nick phụ phức tạp</td>
+                <td>✕ Hoàn toàn không quét được Group kín</td>
+              </tr>
+              <tr>
+                <td><strong>Tốc độ cài đặt &amp; Hệ điều hành</strong></td>
+                <td class="highlight-col">✓ Cài 60 giây trên Windows, Mac, Linux</td>
+                <td>✕ Chỉ chạy Windows, dễ bị báo nhầm virus</td>
+                <td>✓ Dùng trên trình duyệt</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div style="margin-top: 38px;">
+          <img
+            src="assets/images/so-do-quy-trinh-quet-uid-chuyen-doi.svg"
+            alt="Quy trình quét UID khách hàng tiềm năng trên Facebook và chuyển đổi đơn hàng"
+            width="840"
+            height="300"
+            loading="lazy"
+            style="margin: 0 auto;"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest SEO Blog Guides -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Cẩm Nang &amp; Thủ Thuật Khai Thác UID Facebook Hiệu Quả</h2>
+          <p>Bộ hướng dẫn chi tiết từ cơ bản đến nâng cao giúp bạn làm chủ kỹ thuật tìm kiếm khách hàng tiềm năng 0 đồng trên Facebook.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card blog-card">
+            <div>
+              <span class="blog-tag">Hướng dẫn thực chiến</span>
+              <h3><a href="blog/cach-quet-uid-comment-facebook-bang-chrome.html">Cách Quét UID Comment Facebook Bằng Chrome Miễn Phí &amp; Chuẩn Xác Nhất</a></h3>
+              <p>Hướng dẫn từng bước lấy sạch danh sách khách hàng để lại bình luận hỏi giá dưới bài chạy Ads của đối thủ cạnh tranh.</p>
+            </div>
+            <a href="blog/cach-quet-uid-comment-facebook-bang-chrome.html">Đọc chi tiết →</a>
+          </article>
+
+          <article class="card blog-card">
+            <div>
+              <span class="blog-tag">Thủ thuật lọc tệp</span>
+              <h3><a href="blog/cach-loc-uid-nguoi-tha-cam-xuc-like-share-facebook.html">Cách Lọc UID Người Thả Cảm Xúc, Like &amp; Share Bài Viết (Cả Link pfbid)</a></h3>
+              <p>Bí quyết thu thập tệp khách hàng tàu ngầm chỉ thả Like, Tim hoặc Share trên bài viết Fanpage và Facebook Reels.</p>
+            </div>
+            <a href="blog/cach-loc-uid-nguoi-tha-cam-xuc-like-share-facebook.html">Đọc chi tiết →</a>
+          </article>
+
+          <article class="card blog-card">
+            <div>
+              <span class="blog-tag">Khai thác hội nhóm</span>
+              <h3><a href="blog/cach-quet-uid-thanh-vien-group-facebook.html">Cách Quét UID Thành Viên Group Facebook Công Khai &amp; Nhóm Kín An Toàn</a></h3>
+              <p>Cách sử dụng cơ chế tự động cuộn trang DOM Auto-Scroll của FBUID để xuất hàng ngàn thành viên nhóm mà không lo checkpoint.</p>
+            </div>
+            <a href="blog/cach-quet-uid-thanh-vien-group-facebook.html">Đọc chi tiết →</a>
+          </article>
+
+          <article class="card blog-card">
+            <div>
+              <span class="blog-tag">Đánh giá công cụ</span>
+              <h3><a href="blog/so-sanh-cac-tool-quet-uid-facebook.html">So Sánh Các Tool Quét UID Facebook Hiện Nay: Chọn Extension Hay Phần Mềm?</a></h3>
+              <p>Phân tích ưu nhược điểm chi tiết giữa tiện ích Chrome, phần mềm Windows và web online để chọn giải pháp tiết kiệm nhất.</p>
+            </div>
+            <a href="blog/so-sanh-cac-tool-quet-uid-facebook.html">Đọc chi tiết →</a>
+          </article>
+
+          <article class="card blog-card">
+            <div>
+              <span class="blog-tag">Xử lý sự cố</span>
+              <h3><a href="blog/loi-thuong-gap-khi-quet-uid-facebook-va-cach-sua.html">7 Lỗi Thường Gặp Khi Quét UID Facebook Và Cách Sửa Triệt Để Trong 1 Phút</a></h3>
+              <p>Khắc phục ngay lỗi không nhận diện được link pfbid, lỗi danh sách trống, lỗi hết phiên Facebook và lỗi font tiếng Việt khi mở CSV.</p>
+            </div>
+            <a href="blog/loi-thuong-gap-khi-quet-uid-facebook-va-cach-sua.html">Đọc chi tiết →</a>
+          </article>
+
+          <article class="card blog-card">
+            <div>
+              <span class="blog-tag">Cập nhật mới v1.8.1</span>
+              <h3><a href="changelog.html">Nhật Ký Cập Nhật (Changelog) FBUID Scanner — Luôn Tương Thích Thuật Toán Mới</a></h3>
+              <p>Theo dõi các bản nâng cấp tính năng mới nhất từ v1.6.0 đến v1.8.1: tối ưu kích hoạt Device ID và bảo mật Server-side Trial.</p>
+            </div>
+            <a href="changelog.html">Xem lịch sử bản mới →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Homepage Quick FAQ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Câu Hỏi Thường Gặp Khi Sử Dụng Tool Quét UID Facebook</h2>
+          <p>Giải đáp nhanh những thắc mắc phổ biến nhất trước khi bạn cài đặt FBUID Scanner lên trình duyệt.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>1. Sử dụng FBUID Scanner có sợ bị mất nick hay dính Checkpoint Facebook không?</summary>
+            <div class="faq-answer">
+              Hoàn toàn yên tâm! Không giống các phần mềm bên thứ 3 bắt bạn xuất Cookie hoặc cấp quyền Access Token toàn quyền, <strong>FBUID Scanner v1.8.1</strong> hoạt động ngay trên phiên trình duyệt Chrome thật của bạn với nhịp độ giãn cách tự nhiên (1.3 – 1.5 giây/lượt tải), không gửi thông tin đăng nhập Facebook của bạn đi bất cứ đâu.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>2. Tôi có được dùng thử miễn phí trước khi mua Key kích hoạt không?</summary>
+            <div class="faq-answer">
+              Có! Ngay sau khi giải nén và cài đặt tiện ích lên Chrome, Cốc Cốc hoặc Edge, hệ thống sẽ tự động kích hoạt chế độ dùng thử miễn phí theo mã thiết bị của bạn mà không cần điền thẻ ngân hàng hay đăng ký tài khoản rườm rà. Khi hết hạn dùng thử và đã kiểm chứng hiệu quả thực tế, bạn chỉ cần bấm nút <strong>Active / GET CODE</strong> để nhận mã kích hoạt tự động 24/7.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>3. Tiện ích cài được trên những trình duyệt và máy tính nào?</summary>
+            <div class="faq-answer">
+              FBUID Scanner được phát triển theo chuẩn <strong>Manifest V3</strong> mới nhất của Google nên chạy mượt mà trên mọi trình duyệt nhân Chromium bao gồm: <strong>Google Chrome, Cốc Cốc, Microsoft Edge, Brave</strong> trên cả Windows, macOS (MacBook) và Linux.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>4. Tệp dữ liệu xuất ra có định dạng như thế nào?</summary>
+            <div class="faq-answer">
+              Tiện ích xuất ra danh sách gồm 2 trường thông tin quan trọng nhất là <strong>UID số nguyên (Numeric ID)</strong> và <strong>Họ tên hiển thị Facebook</strong> theo định dạng <code>UID|Tên</code> khi Copy nhanh, hoặc 2 cột <code>UID,Name</code> chuẩn UTF-8 khi bấm <strong>Export to file (.CSV)</strong>. Xem thêm <a href="faq.html">toàn bộ 14 câu hỏi thường gặp tại đây</a>.
+            </div>
+          </details>
+        </div>
+
+        <!-- Bottom CTA -->
+        <div class="cta-banner">
+          <div>
+            <h3>Sẵn sàng thu thập hàng ngàn khách hàng tiềm năng ngay hôm nay?</h3>
+            <p>Cài đặt trong 60 giây — Trải nghiệm sức mạnh quét UID Comment, Like, Share &amp; Group mượt mà nhất.</p>
+          </div>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <a class="btn btn-outline" href="downloads/FBUID-Scanner-v1.8.1.zip" download>⬇ Tải FBUID v1.8.1 (.ZIP)</a>
+            <a class="btn btn-accent" href="https://500kuser.com/paytool/fbuid/" target="_blank" rel="noopener">🔑 Mua Key Kích Hoạt Tự Động</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>FBUID Scanner v1.8.1</h4>
+          <p>Giải pháp <strong>extension quét UID Chrome</strong> chuyên nghiệp giúp nhà quảng cáo và người kinh doanh khai thác tệp khách hàng tiềm năng từ Profile, Group và Post Facebook một cách an toàn, nhanh chóng.</p>
+        </div>
+        <div>
+          <h4>Trang Chức Năng</h4>
+          <ul>
+            <li><a href="index.html">Trang chủ giới thiệu</a></li>
+            <li><a href="huong-dan-cai-dat.html">Hướng dẫn cài đặt</a></li>
+            <li><a href="huong-dan-su-dung.html">Hướng dẫn sử dụng</a></li>
+            <li><a href="changelog.html">Lịch sử cập nhật (v1.8.1)</a></li>
+            <li><a href="faq.html">Câu hỏi thường gặp</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Bài Viết Nổi Bật</h4>
+          <ul>
+            <li><a href="blog/cach-quet-uid-comment-facebook-bang-chrome.html">Cách lấy UID comment bài viết</a></li>
+            <li><a href="blog/cach-loc-uid-nguoi-tha-cam-xuc-like-share-facebook.html">Cách lọc UID người thả cảm xúc</a></li>
+            <li><a href="blog/cach-quet-uid-thanh-vien-group-facebook.html">Cách quét UID thành viên Group</a></li>
+            <li><a href="blog/so-sanh-cac-tool-quet-uid-facebook.html">So sánh các tool quét UID</a></li>
+            <li><a href="blog/loi-thuong-gap-khi-quet-uid-facebook-va-cach-sua.html">Sửa lỗi thường gặp khi quét UID</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Hỗ Trợ &amp; Bản Quyền</h4>
+          <ul>
+            <li><a href="https://500kuser.com/paytool/fbuid/" target="_blank" rel="noopener">Cổng nhận Key Active 24/7</a></li>
+            <li><a href="https://www.youtube.com/watch?v=VsbkdiwOQD0" target="_blank" rel="noopener">Kênh YouTube hướng dẫn</a></li>
+            <li><a href="lien-he.html">Liên hệ &amp; Hợp tác Review</a></li>
+            <li><a href="lien-he.html#chinh-sach">Chính sách bảo mật dữ liệu</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 FBUID Scanner. Phát triển trên nền tảng Chrome Extension Manifest V3.</span>
+        <span>Tối ưu tốc độ &amp; hiển thị di động chuẩn Google Search Essentials.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

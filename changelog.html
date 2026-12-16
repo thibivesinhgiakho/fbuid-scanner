@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Changelog - Lịch Sử Cập Nhật Tool Quét UID Facebook FBUID Scanner (v1.8.1)</title>
+  <meta name="description" content="Theo dõi nhật ký cập nhật (Changelog) mới nhất của FBUID Scanner từ v1.6.0 đến v1.8.1: cải tiến quét link pfbid, kích hoạt nhanh Device ID và quản lý dùng thử phía Server." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://quocduymaps.io.vn/changelog.html" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png" />
+
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Changelog - Lịch Sử Cập Nhật FBUID Scanner Mới Nhất (v1.8.1)" />
+  <meta property="og:description" content="Danh sách tính năng mới và các bản vá tương thích thuật toán Facebook mới nhất của tiện ích FBUID Scanner." />
+  <meta property="og:url" content="https://quocduymaps.io.vn/changelog.html" />
+  <meta property="og:image" content="https://quocduymaps.io.vn/assets/images/og-banner.png" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://quocduymaps.io.vn/" },
+      { "@type": "ListItem", "position": 2, "name": "Lịch sử cập nhật (Changelog)", "item": "https://quocduymaps.io.vn/changelog.html" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/images/logo-64.png" alt="Logo FBUID Scanner" width="42" height="42" />
+        <div>
+          FBUID Scanner
+          <span class="brand-sub">Extension Quét UID Chrome v1.8.1</span>
+        </div>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Mở menu" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="Menu chính">
+        <a href="index.html">Trang chủ</a>
+        <a href="huong-dan-cai-dat.html">Cài đặt</a>
+        <a href="huong-dan-su-dung.html">Hướng dẫn dùng</a>
+        <a href="blog/index.html">Blog SEO &amp; Thủ thuật</a>
+        <a href="faq.html">FAQ</a>
+        <a href="changelog.html" class="active">Changelog</a>
+        <a href="lien-he.html">Liên hệ</a>
+      </nav>
+      <div class="header-cta">
+        <a class="btn btn-sm btn-outline" href="https://500kuser.com/paytool/fbuid/" target="_blank" rel="noopener">Nhận Key Active</a>
+        <a class="btn btn-sm btn-primary" href="downloads/FBUID-Scanner-v1.8.1.zip" download>⬇ Tải v1.8.1 (.ZIP)</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container-narrow">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Trang chủ</a> <span>›</span> <span>Nhật ký cập nhật (Changelog)</span>
+      </nav>
+      <h1>Nhật Ký Cập Nhật (Changelog) — FBUID Scanner</h1>
+      <div class="page-meta">
+        <span>🟢 Bản ổn định mới nhất: <strong>v1.8.1</strong></span>
+        <span>🔄 Cam kết cập nhật liên tục theo thuật toán Facebook</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="article-body">
+    <div class="container-narrow">
+      <p>
+        Facebook (Meta) thường xuyên cập nhật giao diện Comet và thay đổi mã truy vấn GraphQL hàng tháng. Không giống những tiện ích miễn phí bị bỏ rơi trên mạng, đội ngũ <strong>FBUID Scanner</strong> liên tục nâng cấp để đảm bảo trải nghiệm quét UID của bạn luôn thông suốt.
+      </p>
+
+      <div class="callout">
+        <strong>📥 Tải bản mới nhất (v1.8.1):</strong>
+        <a href="downloads/FBUID-Scanner-v1.8.1.zip" download style="font-weight:800; text-decoration:underline;">FBUID-Scanner-v1.8.1.zip</a> — Nếu đang dùng bản cũ, bạn chỉ cần giải nén chép đè vào thư mục cũ và bấm <em>Reload (Tải lại)</em> trong <code>chrome://extensions/</code> để giữ nguyên bản quyền!
+      </div>
+
+      <h2>Phiên bản v1.8.1 (Bản phát hành mới nhất — Tháng 12/2026)</h2>
+      <ul>
+        <li><strong>Đồng bộ hóa Device ID &amp; Dùng thử phía máy chủ (Server-Side Trial Sync):</strong> Ghi nhớ chính xác mã thiết bị gốc của người dùng thông qua mã băm ẩn danh SHA-256 (tuyệt đối không thu thập email cá nhân), giúp người dùng cài lại hoặc cập nhật tiện ích vẫn giữ nguyên đúng Device ID cũ.</li>
+        <li><strong>Xác thực chữ ký số RSA Offline:</strong> Người dùng đã kích hoạt Key bản quyền vẫn sử dụng ổn định ngay cả khi máy chủ kiểm tra dùng thử bảo trì định kỳ.</li>
+        <li><strong>Tối ưu hiệu năng quét bài viết dài:</strong> Làm mới tự động mã phiên <code>fb_dtsg</code> trực tiếp từ trang hiện tại giúp giảm thiểu lỗi gián đoạn khi quét các bài viết hàng ngàn bình luận.</li>
+      </ul>
+
+      <h2>Phiên bản v1.8.0 — Nâng cấp Cổng Kích Hoạt Tự Động Tốc Độ Cao</h2>
+      <ul>
+        <li><strong>Chuyển đổi sang hạ tầng API tốc độ cao (<code>500kuser.com/paytool/fbuid/</code>):</strong> Tăng tốc độ kiểm tra và kích hoạt mã <code>FBUID-...</code> nhanh gấp 4 lần so với kiến trúc cũ.</li>
+        <li><strong>Tinh gọn giao diện trong thời gian dùng thử:</strong> Tự động ẩn khu vực nhập mã kích hoạt trong suốt thời gian dùng thử để giao diện quét rộng rãi, gọn gàng nhất; chỉ hiển thị thông minh đúng 1 lần khi người dùng chủ động nhấn nút <strong>Active</strong>.</li>
+      </ul>
+
+      <h2>Phiên bản v1.7.2 — Nút Tắt Active &amp; Huy Hiệu Tích Xanh ✓</h2>
+      <ul>
+        <li>Bổ sung nút <strong>Active</strong> tiện lợi ngay trên thanh tiêu đề cạnh nhãn phiên bản.</li>
+        <li>Tự động đính kèm <code>Device ID</code> lên đường dẫn nhận Key và mở sẵn khung dán mã khi người dùng quay trở lại tiện ích.</li>
+        <li>Khi kích hoạt thành công, nút Active tự động chuyển thành <strong>huy hiệu dấu tích xanh ✓</strong> trực quan.</li>
+      </ul>
+
+      <h2>Phiên bản v1.7.1 — Chế Độ Dùng Thử Liền Mạch &amp; GET CODE 1 Chạm</h2>
+      <ul>
+        <li>Triển khai trải nghiệm dùng thử mượt mà ngay khi cài đặt mà không hiển thị đồng hồ đếm ngược gây rối mắt.</li>
+        <li>Bổ sung nút <strong>Sao chép Device ID</strong> 1 chạm và nút <strong>GET CODE</strong> tự truyền mã thiết bị sang trang thanh toán.</li>
+      </ul>
+
+      <h2>Phiên bản v1.6.0 &amp; v1.7.0 — Nâng Cấp Lõi Quét UID Thế Hệ Mới</h2>
+      <ul>
+        <li><strong>Giải mã toàn diện URL <code>pfbid</code> &amp; Reels:</strong> Hỗ trợ bóc tách Numeric Post ID và mã hóa Base64 <code>feedback:</code> cho mọi định dạng bài đăng Facebook mới nhất.</li>
+        <li><strong>Quét thành viên Group bằng DOM Auto-Scroll:</strong> Loại bỏ hoàn toàn cơ chế xin OAuth Token cũ, chuyển sang tự động điều hướng <code>/members</code> và cuộn trang mượt, giúp bảo vệ tài khoản Facebook tối đa.</li>
+        <li><strong>Bảng kết quả giao diện Xanh Lá (Green Extractor Panel):</strong> Nâng cấp giao diện bảng nổi hiện đại, tự động lọc trùng UID, lọc tài khoản bị khóa và xuất file CSV UTF-8 chuẩn xác.</li>
+      </ul>
+
+      <div class="cta-banner">
+        <div>
+          <h3>Luôn dùng phiên bản mới nhất để đạt tốc độ quét tối đa!</h3>
+          <p>Tải ngay FBUID Scanner v1.8.1 hoặc xem hướng dẫn cài đặt chi tiết trong 60 giây.</p>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn btn-outline" href="downloads/FBUID-Scanner-v1.8.1.zip" download>⬇ Tải FBUID v1.8.1</a>
+          <a class="btn btn-accent" href="huong-dan-cai-dat.html">Hướng Dẫn Cài Đặt</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>FBUID Scanner v1.8.1</h4>
+          <p>Cập nhật đều đặn mỗi tháng để luôn tương thích 100% với Facebook.</p>
+        </div>
+        <div>
+          <h4>Liên Kết Nhanh</h4>
+          <ul>
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="huong-dan-cai-dat.html">Hướng dẫn cài đặt</a></li>
+            <li><a href="huong-dan-su-dung.html">Hướng dẫn sử dụng</a></li>
+            <li><a href="faq.html">Câu hỏi thường gặp</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Bài Viết Hướng Dẫn</h4>
+          <ul>
+            <li><a href="blog/cach-quet-uid-comment-facebook-bang-chrome.html">Lấy UID comment bài viết</a></li>
+            <li><a href="blog/cach-loc-uid-nguoi-tha-cam-xuc-like-share-facebook.html">Lọc UID thả cảm xúc</a></li>
+            <li><a href="blog/loi-thuong-gap-khi-quet-uid-facebook-va-cach-sua.html">Sửa lỗi khi quét UID</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Hỗ Trợ</h4>
+          <ul>
+            <li><a href="https://500kuser.com/paytool/fbuid/" target="_blank" rel="noopener">Nhận Key Active 24/7</a></li>
+            <li><a href="lien-he.html">Liên hệ đội ngũ kỹ thuật</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 FBUID Scanner. All rights reserved.</span>
+        <span>Phiên bản hiện hành: v1.8.1</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://quocduymaps.io.vn/sitemap.xml
