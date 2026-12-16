@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cách Quét UID Group Facebook: Lấy Thành Viên Nhóm Công Khai &amp; Kín Không Checkpoint</title>
+  <meta name="description" content="Hướng dẫn cách quét UID group Facebook (cả nhóm công khai và nhóm kín đã tham gia) xuất ra Excel CSV an toàn bằng cơ chế DOM Auto-Scroll của FBUID Scanner v1.8.1." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://quocduymaps.io.vn/blog/cach-quet-uid-thanh-vien-group-facebook.html" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png" />
+
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Cách Quét UID Group Facebook Công Khai &amp; Nhóm Kín Không Bị Checkpoint" />
+  <meta property="og:description" content="Bóc tách hàng ngàn UID|Tên thành viên hội nhóm Facebook chuẩn xác mà không cần cấp quyền Access Token rủi ro." />
+  <meta property="og:url" content="https://quocduymaps.io.vn/blog/cach-quet-uid-thanh-vien-group-facebook.html" />
+  <meta property="og:image" content="https://quocduymaps.io.vn/assets/images/og-banner.png" />
+
+  <link rel="stylesheet" href="../assets/css/style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://quocduymaps.io.vn/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://quocduymaps.io.vn/blog/" },
+          { "@type": "ListItem", "position": 3, "name": "Cách quét UID Group Facebook", "item": "https://quocduymaps.io.vn/blog/cach-quet-uid-thanh-vien-group-facebook.html" }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "Cách Quét UID Group Facebook: Lấy Thành Viên Nhóm Công Khai & Kín Không Checkpoint",
+        "description": "Hướng dẫn thực chiến cách quét UID group Facebook bằng cơ chế tự động cuộn DOM an toàn trên Chrome với FBUID Scanner v1.8.1.",
+        "image": "https://quocduymaps.io.vn/assets/images/og-banner.png",
+        "datePublished": "2026-12-12T09:00:00+07:00",
+        "dateModified": "2026-12-16T10:00:00+07:00",
+        "author": { "@type": "Organization", "name": "FBUID Scanner Team" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <img src="../assets/images/logo-64.png" alt="Logo FBUID Scanner" width="42" height="42" />
+        <div>
+          FBUID Scanner
+          <span class="brand-sub">Extension Quét UID Chrome v1.8.1</span>
+        </div>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Mở menu" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="Menu chính">
+        <a href="../index.html">Trang chủ</a>
+        <a href="../huong-dan-cai-dat.html">Cài đặt</a>
+        <a href="../huong-dan-su-dung.html">Hướng dẫn dùng</a>
+        <a href="index.html" class="active">Blog SEO &amp; Thủ thuật</a>
+        <a href="../faq.html">FAQ</a>
+        <a href="../changelog.html">Changelog</a>
+        <a href="../lien-he.html">Liên hệ</a>
+      </nav>
+      <div class="header-cta">
+        <a class="btn btn-sm btn-outline" href="https://500kuser.com/paytool/fbuid/" target="_blank" rel="noopener">Nhận Key Active</a>
+        <a class="btn btn-sm btn-primary" href="../downloads/FBUID-Scanner-v1.8.1.zip" download>⬇ Tải Tool (.ZIP)</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container-narrow">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Trang chủ</a> <span>›</span> <a href="index.html">Blog</a> <span>›</span> <span>Quét UID Group Facebook</span>
+      </nav>
+      <h1>Cách Quét UID Thành Viên Group Facebook Công Khai &amp; Nhóm Kín Không Bị Checkpoint</h1>
+      <div class="page-meta">
+        <span>✍️ Tác giả: <strong>Đội ngũ FBUID</strong></span>
+        <span>📅 Cập nhật: <strong>Tháng 12/2026</strong></span>
+        <span>⏱️ Thời gian đọc: <strong>7 phút</strong></span>
+      </div>
+    </div>
+  </section>
+
+  <main class="article-body">
+    <div class="container-narrow">
+      <p>
+        Tìm kiếm một giải pháp <strong>quét UID group</strong> ổn định, lấy được cả thành viên nhóm kín mà không làm tài khoản Facebook bị khóa checkpoint luôn là bài toán đau đầu của dân làm Bất động sản, Tuyển dụng, Giáo dục, Oto và Bán hàng B2B. Trên Facebook, các hội nhóm chuyên đề chính là nơi khách hàng tự phân loại bản thân rõ ràng nhất: người tham gia <em>"Hội cư dân Vinhomes Ocean Park"</em> chắc chắn có liên quan tới khu đô thị đó; người vào <em>"Hội mẹ bầu sinh năm 2026–2027"</em> chắc chắn sắp cần mua đồ sơ sinh và sữa bỉm.
+      </p>
+      <p>
+        Bài viết này sẽ giải thích vì sao cách <strong>quét UID group</strong> bằng API Token truyền thống đã lỗi thời, và hướng dẫn bạn cách sử dụng cơ chế <strong>DOM Auto-Scroll</strong> trên <a href="../index.html"><strong>tool quét UID Facebook FBUID Scanner v1.8.1</strong></a> để trích xuất hàng ngàn thành viên nhóm ra file Excel một cách êm ái, an toàn nhất.
+      </p>
+
+      <div class="toc-box">
+        <strong>📌 Mục lục bài viết:</strong>
+        <ol>
+          <li><a href="#co-che-dom">Sự khác biệt sống còn giữa quét UID Group bằng DOM Auto-Scroll và bằng API Token cũ</a></li>
+          <li><a href="#dieu-kien-nhom-kin">Điều kiện để quét được thành viên của Group Kín (Nhóm Riêng Tư)</a></li>
+          <li><a href="#huong-dan-tung-buoc">Hướng dẫn 4 bước quét UID thành viên Group Facebook trên Chrome</a></li>
+          <li><a href="#meo-quet-nhom-lon">Kinh nghiệm quét các Group lớn 50.000+ thành viên mượt mà nhất</a></li>
+        </ol>
+      </div>
+
+      <h2 id="co-che-dom">1. Tại sao quét UID Group bằng DOM Auto-Scroll lại chống Checkpoint vượt trội?</h2>
+      <p>
+        Trước năm 2025, hầu hết các phần mềm quét thành viên nhóm đều ép tài khoản Facebook của bạn gọi liên tục hàng trăm request ngầm mỗi phút lên Graph API kèm theo một chuỗi <code>access_token</code> lấy qua luồng OAuth cũ. Hệ quả là chỉ sau 2–3 lần quét nhóm 5.000 người, hệ thống AI chống cào dữ liệu (Anti-Scraping) của Meta lập tức phát hiện hành vi bất thường và bắt xác minh danh tính (Checkpoint 956 hoặc 282).
+      </p>
+      <p>
+        Ở phiên bản <strong>FBUID Scanner v1.8.1</strong>, đội ngũ phát triển đã thiết kế lại hoàn toàn tính năng <strong>quét UID group</strong> theo cơ chế <strong>DOM-based Auto-Scroll</strong>:
+      </p>
+      <ul>
+        <li><strong>Không yêu cầu <code>access_token</code> hay <code>fb_dtsg</code> khi quét giao diện thành viên:</strong> Tiện ích tự động điều hướng trình duyệt của bạn tới đúng trang <code>https://www.facebook.com/groups/ten-nhom/members</code>.</li>
+        <li><strong>Mô phỏng 100% thao tác cuộn chuột tự nhiên của người thật:</strong> Cứ mỗi <code>1.300ms</code> (1,3 giây), tiện ích cuộn nhẹ khung trang xuống cuối để trình duyệt tự tải danh sách thành viên tiếp theo, đồng thời đọc trực tiếp các thẻ liên kết thành viên (<code>/groups/.../user/UID</code>) hiển thị trên màn hình.</li>
+        <li><strong>Tự động làm sạch nhãn giao diện:</strong> Lọc bỏ hoàn toàn các nút chức năng như <em>"Thêm bạn bè"</em>, <em>"Nhắn tin"</em>, <em>"Theo dõi"</em> và các tài khoản đã xóa, chỉ giữ lại đúng <code>UID|Họ và tên thành viên</code> tinh khiết.</li>
+      </ul>
+
+      <figure>
+        <img
+          src="../assets/images/ui-quet-thanh-vien-group.svg"
+          alt="Cơ chế quét UID group Facebook tự động cuộn trang DOM Auto-Scroll an toàn"
+          width="840"
+          height="420"
+          loading="lazy"
+        />
+        <figcaption>FBUID v1.8.1 tự động mở tab /members và cuộn trang mượt mà mỗi 1.3 giây như người dùng thật.</figcaption>
+      </figure>
+
+      <h2 id="dieu-kien-nhom-kin">2. FBUID Scanner có quét được thành viên Group Kín (Private Group) không?</h2>
+      <p>
+        Câu trả lời là <strong>CÓ</strong>, miễn là thỏa mãn 2 điều kiện hiển thị tiêu chuẩn của Facebook:
+      </p>
+      <ol>
+        <li><strong>Tài khoản Facebook đang đăng nhập trên Chrome của bạn đã là thành viên của Nhóm Kín đó:</strong> Nếu bạn chưa vào nhóm, Facebook chỉ cho xem phần Giới thiệu chứ không tải danh sách thành viên. Vì vậy, với các nhóm kín mục tiêu, bạn chỉ cần cho nick Facebook xin tham gia nhóm trước 1–2 ngày.</li>
+        <li><strong>Nhóm có hiển thị tab "Mọi người / Thành viên" (Members):</strong> Hầu hết 95% các hội nhóm cộng đồng, cư dân, mua bán đều để mở tab này cho thành viên trong nhóm nhìn thấy nhau.</li>
+      </ol>
+
+      <!-- Video Embed -->
+      <div class="video-showcase" style="margin: 28px 0;">
+        <div
+          class="yt-facade"
+          role="button"
+          tabindex="0"
+          data-yt-id="VsbkdiwOQD0"
+          data-yt-title="Video hướng dẫn cách quét UID thành viên Group Facebook bằng Chrome"
+          aria-label="Phát video hướng dẫn quét UID Group Facebook"
+        >
+          <img
+            class="yt-thumb"
+            src="https://i.ytimg.com/vi/VsbkdiwOQD0/hqdefault.jpg"
+            alt="Video hướng dẫn quét UID group Facebook và xuất danh sách thành viên ra Excel"
+            width="820"
+            height="461"
+            loading="lazy"
+          />
+          <div class="yt-overlay">
+            <div class="yt-play-btn" aria-hidden="true"></div>
+            <span class="yt-caption">▶ Xem Video thao tác quét thành viên Group thực tế</span>
+          </div>
+        </div>
+        <div class="video-meta-bar">
+          <span>Xem chi tiết từ bước cài đặt tới khi xuất danh sách thành viên ra file CSV</span>
+          <a href="https://www.youtube.com/watch?v=VsbkdiwOQD0" target="_blank" rel="noopener">Mở xem trên YouTube ↗</a>
+        </div>
+      </div>
+
+      <h2 id="huong-dan-tung-buoc">3. Hướng dẫn 4 bước quét UID thành viên Group Facebook bằng Chrome</h2>
+
+      <h3>Bước 1: Cài đặt tiện ích FBUID Scanner v1.8.1</h3>
+      <p>
+        Tải gói <a href="../downloads/FBUID-Scanner-v1.8.1.zip" download><strong>FBUID-Scanner-v1.8.1.zip</strong></a> và nạp vào trình duyệt Chrome / Cốc Cốc / Edge qua <code>chrome://extensions/</code> theo <a href="../huong-dan-cai-dat.html">hướng dẫn cài đặt</a>.
+      </p>
+
+      <h3>Bước 2: Copy đường dẫn (URL) của Group cần quét</h3>
+      <p>
+        Truy cập vào Group Facebook bạn muốn khai thác và copy đường dẫn trên thanh địa chỉ trình duyệt. Bạn có thể copy link trang chủ của nhóm (ví dụ <code>https://www.facebook.com/groups/congdongmarketing</code>) hoặc link tab thành viên (<code>.../members</code>) đều được — FBUID sẽ tự động nhận diện và chuyển tới đúng danh sách thành viên cho bạn!
+      </p>
+
+      <h3>Bước 3: Bấm Quét UID ở tab Group</h3>
+      <ol>
+        <li>Nhấp vào biểu tượng <strong>FBUID Scanner</strong> trên thanh tiện ích.</li>
+        <li>Mặc định tab đầu tiên <strong>◉ Group</strong> đã được chọn sẵn.</li>
+        <li>Dán đường link nhóm vào ô <code>https://www.facebook.com/groups/groupid</code> và nhấn nút <strong>Quét UID</strong>.</li>
+      </ol>
+
+      <h3>Bước 4: Giữ tab hoạt động và Xuất file CSV</h3>
+      <ul>
+        <li>Một tab mới mở trang <em>Thành viên</em> của nhóm cùng bảng điều khiển màu xanh lá ở góc phải.</li>
+        <li>Con số <code>Đang quét (150)... (320)... (890)...</code> sẽ tăng liên tục mỗi khi trang cuộn xuống tải thêm thành viên mới.</li>
+        <li>Sau 8 nhịp cuộn liên tiếp nếu đã chạm đáy danh sách (hoặc khi bạn chủ động bấm nút <strong>Dừng</strong>), hãy nhấn <strong>Export to file</strong> để tải ngay file CSV về máy tính.</li>
+      </ul>
+
+      <h2 id="meo-quet-nhom-lon">4. Kinh nghiệm vàng khi quét các Group lớn 50.000 – 200.000 thành viên</h2>
+      <p>
+        Đối với những hội nhóm khổng lồ có hàng trăm ngàn thành viên, bạn cần nắm rõ 3 đặc điểm kỹ thuật của trình duyệt Chrome và Facebook để đạt hiệu suất cao nhất:
+      </p>
+      <ol>
+        <li><strong>Giới hạn hiển thị danh sách cuộn của trình duyệt (RAM DOM Limit):</strong> Khi một trang web Facebook cuộn liên tục qua mốc 3.000 – 5.000 thành viên, bản thân tab Chrome phải giữ hàng chục ngàn phần tử giao diện trong bộ nhớ RAM nên tốc độ tải của Facebook sẽ chậm dần. Kinh nghiệm thực chiến tốt nhất là cứ đạt khoảng <strong>3.000 – 5.000 thành viên mới nhất</strong> (đây cũng chính là những thành viên vừa gia nhập nhóm gần đây nhất và đang còn hoạt động sôi nổi nhất!), bạn bấm <strong>Export to file</strong> để thu về tệp khách hàng chất lượng nhất.</li>
+        <li><strong>Kết hợp quét bài viết nổi bật bên trong Group:</strong> Trong một Group 100.000 người sẽ có cả nick cũ không còn online hoặc người bán hàng nằm vùng. Để lọc ra 100% người mua thật đang online tuần này, ngoài việc quét danh sách thành viên mới vào nhóm, bạn hãy copy link <strong>5–10 bài đăng thảo luận sôi nổi nhất tuần qua trong Group đó</strong> rồi chuyển sang chế độ <a href="cach-quet-uid-comment-facebook-bang-chrome.html">quét UID Comment</a> và <a href="cach-loc-uid-nguoi-tha-cam-xuc-like-share-facebook.html">lọc UID người thả cảm xúc</a>!</li>
+        <li><strong>Không thu nhỏ (Minimize) cửa sổ đang quét:</strong> Chrome có cơ chế tiết kiệm tài nguyên tạm dừng render cuộn trang nếu cửa sổ bị thu nhỏ xuống dưới thanh Taskbar. Bạn chỉ cần để cửa sổ đó mở bình thường trên màn hình trong vài phút tool chạy là xong.</li>
+      </ol>
+
+      <div class="cta-banner">
+        <div>
+          <h3>Khai thác ngay các Group khách hàng tiềm năng trong ngành của bạn!</h3>
+          <p>Tải miễn phí FBUID Scanner v1.8.1 — Quét Group mượt mà, không cần Token, hạn chế tối đa Checkpoint.</p>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn btn-outline" href="../downloads/FBUID-Scanner-v1.8.1.zip" download>⬇ Tải FBUID v1.8.1 (.ZIP)</a>
+          <a class="btn btn-accent" href="https://500kuser.com/paytool/fbuid/" target="_blank" rel="noopener">🔑 Nhận Key Active 24/7</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:0; padding-top:0;">
+        <span>© 2026 FBUID Scanner — <a href="../index.html">Tool Quét UID Facebook</a></span>
+        <span><a href="so-sanh-cac-tool-quet-uid-facebook.html">So sánh các tool quét UID</a> · <a href="index.html">Xem tất cả bài Blog</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>
