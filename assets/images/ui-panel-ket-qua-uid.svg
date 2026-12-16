@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 460" width="840" height="460" role="img" aria-label="Bảng kết quả quét UID Facebook trực tiếp trên trình duyệt Chrome và xuất file CSV Excel">
+  <defs>
+    <linearGradient id="greenPanel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#166534"/>
+      <stop offset="50%" stop-color="#15803d"/>
+      <stop offset="100%" stop-color="#84cc16"/>
+    </linearGradient>
+    <linearGradient id="exportBtn" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14532d"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+    <filter id="panelShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#0f172a" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <!-- Simulated Facebook Page Backdrop -->
+  <rect width="840" height="460" rx="20" fill="#f0f2f5"/>
+  <rect x="0" y="0" width="840" height="54" rx="20" fill="#ffffff"/>
+  <rect x="0" y="30" width="840" height="24" fill="#ffffff"/>
+  <circle cx="38" cy="27" r="16" fill="#1877f2"/>
+  <text x="38" y="34" text-anchor="middle" fill="#fff" font-family="Segoe UI, Arial" font-size="21" font-weight="900">f</text>
+  <rect x="68" y="13" width="230" height="28" rx="14" fill="#f0f2f5"/>
+  <text x="84" y="31" fill="#65676b" font-family="Segoe UI, Arial" font-size="12">Tìm kiếm trên Facebook...</text>
+
+  <!-- Simulated FB Post behind -->
+  <g opacity="0.55" font-family="Segoe UI, Arial, sans-serif">
+    <rect x="28" y="76" width="310" height="356" rx="14" fill="#ffffff"/>
+    <circle cx="58" cy="108" r="18" fill="#cbd5e1"/>
+    <rect x="86" y="96" width="140" height="12" rx="6" fill="#94a3b8"/>
+    <rect x="86" y="114" width="90" height="9" rx="4" fill="#cbd5e1"/>
+    <rect x="44" y="144" width="276" height="110" rx="10" fill="#e2e8f0"/>
+    <text x="46" y="282" fill="#334155" font-size="12.5" font-weight="700">👍 ❤️ 1.248 lượt thích · 486 bình luận</text>
+    <rect x="44" y="302" width="260" height="36" rx="10" fill="#f1f5f9"/>
+    <rect x="44" y="348" width="240" height="36" rx="10" fill="#f1f5f9"/>
+    <rect x="44" y="394" width="270" height="26" rx="8" fill="#f1f5f9"/>
+  </g>
+
+  <!-- Exact Replica of FBUID Green Floating Extractor Panel -->
+  <g transform="translate(295, 72)" filter="url(#panelShadow)" font-family="Segoe UI, Inter, Arial, sans-serif">
+    <rect width="512" height="348" rx="16" fill="url(#greenPanel)" stroke="#bbf7d0" stroke-width="1.5"/>
+
+    <!-- Close button -->
+    <circle cx="506" cy="6" r="15" fill="#f0fdf4" stroke="#bbf7d0"/>
+    <text x="506" y="11" text-anchor="middle" fill="#14532d" font-size="15" font-weight="800">×</text>
+
+    <!-- Status Top Row -->
+    <circle cx="32" cy="36" r="9" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="36 14"/>
+    <text x="50" y="41" fill="#f0fdf4" font-size="15" font-weight="800">Đã quét hết danh sách (486 UID)</text>
+
+    <rect x="378" y="18" width="114" height="36" rx="11" fill="#f0fdf4" stroke="#bbf7d0"/>
+    <text x="435" y="41" text-anchor="middle" fill="#14532d" font-size="13" font-weight="800">▶ Tiếp tục</text>
+
+    <!-- Textarea Output UID|Name -->
+    <rect x="20" y="68" width="472" height="192" rx="12" fill="#f7fff8" stroke="#bbf7d0" stroke-width="1.5"/>
+    <g font-family="Consolas, monospace" font-size="13.2" fill="#14532d">
+      <text x="36" y="96">100004829104721|Nguyễn Minh Tuấn</text>
+      <text x="36" y="118">100008391827364|Trần Thu Hương</text>
+      <text x="36" y="140">100012948573612|Lê Hoàng Nam</text>
+      <text x="36" y="162">100006748291038|Phạm Thanh Thảo</text>
+      <text x="36" y="184">100029384756102|Vũ Đức Anh</text>
+      <text x="36" y="206">100009182736455|Đặng Ngọc Mai</text>
+      <text x="36" y="228">100015647382910|Hoàng Gia Bảo</text>
+      <text x="36" y="248" fill="#15803d" font-weight="700">... tự động lọc trùng &amp; loại bỏ nick ảo lỗi</text>
+    </g>
+
+    <!-- Action Buttons -->
+    <rect x="20" y="278" width="228" height="48" rx="12" fill="url(#exportBtn)" stroke="#86efac" stroke-opacity="0.4"/>
+    <text x="134" y="307" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">⬇ Export to file (.CSV)</text>
+
+    <rect x="264" y="278" width="228" height="48" rx="12" fill="#ecfccb" stroke="#bef264"/>
+    <text x="378" y="307" text-anchor="middle" fill="#14532d" font-size="14" font-weight="800">📋 Copy to clipboard</text>
+  </g>
+</svg>

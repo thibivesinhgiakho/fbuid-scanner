@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 420" width="840" height="420" role="img" aria-label="Hướng dẫn cài đặt Extension quét UID Chrome bằng chế độ Developer mode và Load unpacked">
+  <rect width="840" height="420" rx="18" fill="#f8fafc" stroke="#cbd5e1"/>
+  <!-- Browser URL Bar -->
+  <rect x="0" y="0" width="840" height="52" rx="18" fill="#e2e8f0"/>
+  <rect x="0" y="30" width="840" height="22" fill="#e2e8f0"/>
+  <circle cx="26" cy="26" r="6" fill="#ef4444"/>
+  <circle cx="46" cy="26" r="6" fill="#f59e0b"/>
+  <circle cx="66" cy="26" r="6" fill="#22c55e"/>
+  <rect x="96" y="11" width="460" height="30" rx="15" fill="#ffffff"/>
+  <text x="116" y="31" fill="#0f172a" font-family="Consolas, monospace" font-size="13.5" font-weight="700">chrome://extensions/</text>
+
+  <!-- Chrome Extensions Top Bar -->
+  <rect x="0" y="52" width="840" height="58" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="32" y="88" fill="#0f172a" font-family="Segoe UI, Arial" font-size="18" font-weight="800">Tiện ích (Extensions)</text>
+
+  <!-- Developer Mode Toggle Highlight -->
+  <rect x="572" y="63" width="244" height="36" rx="18" fill="#fef2f2" stroke="#ef4444" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="590" y="86" fill="#1e293b" font-family="Segoe UI, Arial" font-size="13" font-weight="700">Chế độ nhà phát triển</text>
+  <rect x="756" y="70" width="44" height="22" rx="11" fill="#2563eb"/>
+  <circle cx="789" cy="81" r="8" fill="#ffffff"/>
+
+  <!-- Step 1 Badge -->
+  <rect x="580" y="106" width="230" height="28" rx="8" fill="#ef4444"/>
+  <text x="695" y="124" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial" font-size="12" font-weight="800">BƯỚC 1: Bật công tắc sang Phải</text>
+
+  <!-- Sub Action Bar (Load unpacked) -->
+  <rect x="0" y="110" width="560" height="54" fill="#ffffff"/>
+  <rect x="28" y="120" width="225" height="36" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="140" y="143" text-anchor="middle" fill="#1d4ed8" font-family="Segoe UI, Arial" font-size="13" font-weight="800">📂 Tải tiện ích đã giải nén</text>
+  <rect x="268" y="120" width="150" height="36" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="343" y="143" text-anchor="middle" fill="#64748b" font-family="Segoe UI, Arial" font-size="12.5">Đóng gói tiện ích</text>
+
+  <!-- Step 2 Badge -->
+  <rect x="28" y="164" width="280" height="28" rx="8" fill="#2563eb"/>
+  <text x="168" y="182" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial" font-size="12" font-weight="800">BƯỚC 2: Chọn thư mục FBUID-Scanner-v1.8.1</text>
+
+  <!-- Installed Extension Card -->
+  <g transform="translate(32, 214)" font-family="Segoe UI, Arial, sans-serif">
+    <rect width="470" height="172" rx="14" fill="#ffffff" stroke="#86efac" stroke-width="2"/>
+    <rect x="20" y="22" width="52" height="52" rx="12" fill="#166534"/>
+    <text x="46" y="54" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="900">FBI</text>
+    <text x="88" y="42" fill="#0f172a" font-size="15.5" font-weight="800">Quét UID từ Profile, Group và Post</text>
+    <rect x="358" y="25" width="52" height="22" rx="11" fill="#dcfce7"/>
+    <text x="384" y="40" text-anchor="middle" fill="#166534" font-size="11.5" font-weight="800">1.8.1</text>
+    <text x="88" y="65" fill="#475569" font-size="12.5">FBUID Scanner - Trích xuất UID Comment, Like, Share &amp; Group</text>
+    <text x="88" y="86" fill="#16a34a" font-size="12" font-weight="700">✓ Đã cài đặt thành công (Manifest V3 chuẩn bảo mật)</text>
+
+    <line x1="20" y1="114" x2="450" y2="114" stroke="#f1f5f9" stroke-width="1.5"/>
+    <rect x="20" y="128" width="88" height="28" rx="7" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="64" y="146" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">Chi tiết</text>
+    <rect x="118" y="128" width="88" height="28" rx="7" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="162" y="146" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">Tải lại ↻</text>
+
+    <!-- Toggle ON -->
+    <rect x="404" y="131" width="44" height="22" rx="11" fill="#16a34a"/>
+    <circle cx="437" cy="142" r="8" fill="#ffffff"/>
+  </g>
+
+  <!-- Step 3 Pin note -->
+  <g transform="translate(530, 214)" font-family="Segoe UI, Arial, sans-serif">
+    <rect width="278" height="172" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+    <text x="22" y="36" fill="#166534" font-size="14" font-weight="800">BƯỚC 3: Ghim lên thanh Chrome</text>
+    <text x="22" y="64" fill="#334155" font-size="12.5">1. Bấm biểu tượng mảnh ghép 🧩</text>
+    <text x="22" y="88" fill="#334155" font-size="12.5">2. Bấm nút Ghim 📌 cạnh FBUID</text>
+    <text x="22" y="112" fill="#334155" font-size="12.5">3. Mở Facebook &amp; quét ngay!</text>
+    <rect x="22" y="128" width="234" height="28" rx="7" fill="#dcfce7"/>
+    <text x="139" y="146" text-anchor="middle" fill="#14532d" font-size="11.5" font-weight="700">Dùng được cho Chrome, Cốc Cốc, Edge</text>
+  </g>
+</svg>
