@@ -51,7 +51,7 @@
         <img src="../assets/images/logo-64.png" alt="Logo FBUID Scanner" width="42" height="42" />
         <div>
           FBUID Scanner
-          <span class="brand-sub">Extension Quét UID Chrome v1.8.1</span>
+          <span class="brand-sub">Extension Quét UID Chrome</span>
         </div>
       </a>
       <button class="menu-toggle" type="button" aria-label="Mở menu" aria-expanded="false">☰</button>
@@ -66,7 +66,7 @@
       </nav>
       <div class="header-cta">
         <a class="btn btn-sm btn-outline" href="https://500kuser.com/paytool/fbuid/" target="_blank" rel="noopener">Nhận Key Active</a>
-        <a class="btn btn-sm btn-primary" href="https://drive.google.com/drive/folders/1jGqnlR7uaHJfKzjP8gVFzU2ez1p6UJ6B" target="_blank" rel="noopener">⬇ Tải Tool (.ZIP)</a>
+        <a class="btn btn-sm btn-primary" href="https://drive.google.com/drive/folders/1jGqnlR7uaHJfKzjP8gVFzU2ez1p6UJ6B" target="_blank" rel="noopener">⬇ Tải File</a>
       </div>
     </div>
   </header>
@@ -91,7 +91,7 @@
         Trong quá trình hỗ trợ hàng ngàn người dùng khai thác dữ liệu khách hàng, đội ngũ kỹ thuật của chúng tôi nhận thấy đa số các <strong>lỗi thường gặp khi quét UID</strong> trên Facebook không phải do hỏng máy hay tài khoản bị lỗi, mà xuất phát từ việc dán sai dạng liên kết rút gọn, phiên trình duyệt để treo quá lâu hoặc mở sai bảng mã file CSV trong Excel.
       </p>
       <p>
-        Bài viết này tổng hợp đầy đủ <strong>7 lỗi thường gặp khi quét UID Facebook</strong> phổ biến nhất (áp dụng cho cả người đang dùng các tool cũ bị lỗi lẫn người dùng <a href="../index.html"><strong>extension quét UID Chrome FBUID Scanner v1.8.1</strong></a>) kèm hướng dẫn khắc phục dứt điểm từng lỗi chỉ trong 1 phút.
+        Bài viết này tổng hợp đầy đủ <strong>7 lỗi thường gặp khi quét UID Facebook</strong> phổ biến nhất (áp dụng cho cả người đang dùng các tool cũ bị lỗi lẫn người dùng <a href="../index.html"><strong>extension quét UID Chrome FBUID Scanner</strong></a>) kèm hướng dẫn khắc phục dứt điểm từng lỗi chỉ trong 1 phút.
       </p>
 
       <div class="toc-box">
@@ -109,7 +109,7 @@
 
       <h2 id="loi-1">Lỗi 1: Chrome báo "Manifest file is missing or unreadable" khi Load unpacked</h2>
       <ul>
-        <li><strong>Nguyên nhân:</strong> Khi giải nén file <code>.zip</code> trên Windows, nhiều phần mềm giải nén tự tạo ra 2 lớp thư mục lồng vào nhau (ví dụ <code>FBUID-Scanner-v1.8.1\FBUID-Scanner-v1.8.1\manifest.json</code>). Nếu bạn chọn thư mục vỏ bên ngoài cùng, Chrome sẽ không nhìn thấy file <code>manifest.json</code>.</li>
+        <li><strong>Nguyên nhân:</strong> Khi giải nén file <code>.zip</code> trên Windows, nhiều phần mềm giải nén tự tạo ra 2 lớp thư mục lồng vào nhau (ví dụ <code>FBUID Scanner\FBUID Scanner\manifest.json</code>). Nếu bạn chọn thư mục vỏ bên ngoài cùng, Chrome sẽ không nhìn thấy file <code>manifest.json</code>.</li>
         <li><strong>Cách sửa trong 10 giây:</strong> Khi bấm nút <strong>Tải tiện ích đã giải nén (Load unpacked)</strong> tại <code>chrome://extensions/</code>, bạn hãy bấm đúp vào sâu thêm 1 cấp thư mục sao cho bên trong nhìn thấy các thư mục con <code>images</code>, <code>scripts</code>, <code>styles</code> rồi mới bấm <em>Select Folder</em>. Xem hình minh họa tại <a href="../huong-dan-cai-dat.html">trang hướng dẫn cài đặt</a>.</li>
       </ul>
 
@@ -126,7 +126,7 @@
 
       <h2 id="loi-2">Lỗi 2: Không xác định được ID bài viết từ link chia sẻ rút gọn hoặc link pfbid</h2>
       <ul>
-        <li><strong>Nguyên nhân:</strong> Nếu bạn dùng các tool đời cũ, mọi link chứa <code>pfbid02...</code> đều sẽ thất bại. Còn nếu dùng FBUID v1.8.1 mà vẫn gặp thông báo <em>"Không xác định được ID bài viết"</em>, nguyên nhân thường là bạn dán đường link rút gọn qua trung gian như <code>fb.watch/...</code> hoặc link chia sẻ dạng <code>/share/p/...</code> chưa kịp chuyển hướng (redirect) về URL bài viết gốc, hoặc bạn mở một album nhiều ảnh nhưng đang đứng ở ảnh con không có bình luận.</li>
+        <li><strong>Nguyên nhân:</strong> Nếu bạn dùng các tool đời cũ, mọi link chứa <code>pfbid02...</code> đều sẽ thất bại. Còn nếu dùng FBUID mà vẫn gặp thông báo <em>"Không xác định được ID bài viết"</em>, nguyên nhân thường là bạn dán đường link rút gọn qua trung gian như <code>fb.watch/...</code> hoặc link chia sẻ dạng <code>/share/p/...</code> chưa kịp chuyển hướng (redirect) về URL bài viết gốc, hoặc bạn mở một album nhiều ảnh nhưng đang đứng ở ảnh con không có bình luận.</li>
         <li><strong>Cách sửa triệt để:</strong> Hãy mở trực tiếp bài viết đó trên trình duyệt Chrome trước, bấm vào <strong>mốc ngày giờ đăng bài</strong> để thanh địa chỉ trình duyệt nhảy sang đường dẫn chuẩn của bài post (có dạng <code>/posts/...</code>, <code>/permalink/...</code>, <code>/reel/...</code> hoặc <code>story_fbid=...</code>), sau đó copy đường dẫn trên thanh địa chỉ dán vào tab <strong>Post</strong> của FBUID Scanner.</li>
       </ul>
 
@@ -194,18 +194,18 @@
         <li><strong>Nguyên nhân &amp; Cách xử lý:</strong>
           <ul>
             <li>Nếu báo <em>"Mã này được cấp cho thiết bị khác"</em>: Mỗi mã <code>FBUID-...</code> được ký số gắn với đúng <strong>Device ID</strong> hiển thị trên tiện ích lúc bạn bấm nút <strong>Active / GET CODE</strong>. Hãy kiểm tra xem bạn có đang dán nhầm mã của máy tính khác hoặc một hồ sơ (Profile) Chrome khác hay không.</li>
-            <li>Nếu báo <em>"Không kiểm tra được License"</em>: Kiểm tra lại kết nối mạng Internet của bạn (không bật VPN/Proxy chặn kết nối tới <code>500kuser.com</code>), sau đó vào <code>chrome://extensions/</code> bấm nút <strong>Tải lại (Reload ↻)</strong> trên thẻ FBUID Scanner. Đồng thời kiểm tra trang <a href="../changelog.html"><strong>Changelog</strong></a> để chắc chắn bạn đang dùng bản <strong>v1.8.1</strong> mới nhất!</li>
+            <li>Nếu báo <em>"Không kiểm tra được License"</em>: Kiểm tra lại kết nối mạng Internet của bạn (không bật VPN/Proxy chặn kết nối tới <code>500kuser.com</code>), sau đó vào <code>chrome://extensions/</code> bấm nút <strong>Tải lại (Reload ↻)</strong> trên thẻ FBUID Scanner. Đồng thời kiểm tra trang <a href="../changelog.html"><strong>Changelog</strong></a> để chắc chắn bạn đang dùng bản <strong></strong> mới nhất!</li>
           </ul>
         </li>
       </ul>
 
       <div class="cta-banner">
         <div>
-          <h3>Đang dùng bản cũ hay tool khác bị lỗi? Nâng cấp ngay lên FBUID v1.8.1!</h3>
-          <p>Phiên bản v1.8.1 mới nhất đã khắc phục toàn diện lỗi link pfbid, Reels và đồng bộ Device ID ổn định.</p>
+          <h3>Đang dùng bản cũ hay tool khác bị lỗi? Tải ngay bản mới nhất của FBUID!</h3>
+          <p>Phiên bản mới nhất đã khắc phục toàn diện lỗi link pfbid, Reels và đồng bộ Device ID ổn định.</p>
         </div>
         <div style="display:flex; gap:10px; flex-wrap:wrap;">
-          <a class="btn btn-outline" href="https://drive.google.com/drive/folders/1jGqnlR7uaHJfKzjP8gVFzU2ez1p6UJ6B" target="_blank" rel="noopener">⬇ Tải Bản Mới v1.8.1 (.ZIP)</a>
+          <a class="btn btn-outline" href="https://drive.google.com/drive/folders/1jGqnlR7uaHJfKzjP8gVFzU2ez1p6UJ6B" target="_blank" rel="noopener">⬇ Tải File</a>
           <a class="btn btn-accent" href="../lien-he.html">Liên Hệ Hỗ Trợ Kỹ Thuật</a>
         </div>
       </div>
